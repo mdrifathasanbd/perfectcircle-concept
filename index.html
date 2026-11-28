@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfect Circle | Expert consultancy for UK infrastructure, through one appointment</title>
+<meta name="description" content="Perfect Circle gives UK public sector and utilities clients compliant access to 500+ specialist consultancy partners through SCAPE Consultancy frameworks, with separate frameworks for England, Wales and Northern Ireland, and for Scotland.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"Organization","@id":"https://www.perfectcircle.co.uk/#org","name":"Perfect Circle","url":"https://www.perfectcircle.co.uk/",
+     "description":"A collective enterprise providing advisory, consultancy, professional and technical services for infrastructure, built and natural environment projects through SCAPE Consultancy frameworks.",
+     "telephone":"+44 345 045 0050","email":"info@perfectcircle.co.uk",
+     "address":{"@type":"PostalAddress","streetAddress":"Halford House, Charles Street","addressLocality":"Leicester","postalCode":"LE1 1HA","addressCountry":"GB"},
+     "areaServed":["England","Wales","Northern Ireland","Scotland"]},
+    {"@type":"Service","name":"Consultancy services via SCAPE Consultancy framework (England, Wales and Northern Ireland)","provider":{"@id":"https://www.perfectcircle.co.uk/#org"},"areaServed":["England","Wales","Northern Ireland"]},
+    {"@type":"Service","name":"Consultancy services via SCAPE Scotland Consultancy framework","provider":{"@id":"https://www.perfectcircle.co.uk/#org"},"areaServed":"Scotland"}
+  ]
+}
+</script>
+<style>
+:root{
+  --petrol:#043F54;--deep:#00232B;--cyan:#00B4E5;--yellow:#FFCB00;
+  --mist:#E5E8EB;--ice:#EEF7FC;--white:#fff;--soft:#4A6670;
+  --max:1320px;--pad:clamp(20px,4vw,56px);--ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Outfit",system-ui,sans-serif;font-weight:300;font-size:18px;line-height:1.6;color:var(--deep);background:var(--white);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;font-weight:600;letter-spacing:-.025em;line-height:1.04;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--yellow);padding:10px 16px;z-index:100}
+.skip:focus{left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;font:500 16px/1 "Outfit",sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-yellow{background:var(--yellow);color:var(--deep)}.btn-yellow:hover{background:#ffd93d}
+.btn-ghost{color:#fff;border-color:rgba(255,255,255,.45)}.btn-ghost:hover{border-color:#fff}
+.btn-dark{background:var(--deep);color:#fff}.btn-dark:hover{background:var(--petrol)}
+.btn svg{width:18px;height:18px}
+
+/* Header */
+.hdr{position:fixed;inset:0 0 auto;z-index:50;color:#fff;transition:background .3s,color .3s,box-shadow .3s}
+.hdr.solid{background:#fff;color:var(--deep);box-shadow:0 1px 0 var(--mist)}
+.hdr .bar{display:flex;align-items:center;justify-content:space-between;height:88px;gap:20px}
+.logo{width:150px;flex:none;display:block}.logo svg{width:100%;height:auto}
+.logo .lt{fill:currentColor}
+.nav{display:flex;align-items:center;gap:2px}
+.nav a{font-size:16px;font-weight:400;text-decoration:none;padding:12px 13px;border-radius:999px}
+.nav a:hover{background:rgba(127,127,127,.14)}
+.nav .cta{background:var(--yellow);color:var(--deep);font-weight:500;padding:13px 22px;margin-left:10px}
+.nav .cta:hover{background:#ffd93d}
+.menu{display:none;background:none;border:0;color:inherit;cursor:pointer;padding:8px}
+.menu svg{width:28px;height:28px}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:var(--deep)}
+.hero-img{position:absolute;inset:0}
+.hero-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:settle 2.4s var(--ease) forwards}
+@keyframes settle{to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,35,43,.92) 0%,rgba(0,35,43,.7) 45%,rgba(4,63,84,.25) 100%),linear-gradient(0deg,rgba(0,35,43,.85),rgba(0,35,43,0) 45%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:56px;padding-top:150px}
+.hero h1{font-size:clamp(48px,7vw,108px);font-weight:700;letter-spacing:-.045em;line-height:.95;max-width:13ch}
+.hero-foot{margin-top:46px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:end;border-top:1px solid rgba(255,255,255,.22);padding-top:30px}
+.hero-foot p{font-size:clamp(18px,1.4vw,21px);max-width:44ch;color:rgba(255,255,255,.86)}
+.switch-wrap{justify-self:end;width:100%;max-width:520px}
+.switch-label{font-size:15px;color:rgba(255,255,255,.7);margin-bottom:12px;display:block}
+.switch{display:grid;grid-template-columns:1fr 1fr;background:rgba(255,255,255,.1);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px;position:relative}
+.switch button{position:relative;z-index:1;background:none;border:0;color:#fff;font:500 16px/1.2 "Outfit",sans-serif;padding:14px 16px;border-radius:999px;cursor:pointer;transition:color .3s}
+.switch button[aria-pressed="true"]{color:var(--deep)}
+.switch .pill{position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);background:#fff;border-radius:999px;transition:transform .4s var(--ease)}
+.switch[data-region="scotland"] .pill{transform:translateX(100%)}
+.hero-go{margin-top:16px;display:flex;gap:12px;flex-wrap:wrap}
+.hero-go .btn{flex:1;justify-content:center}
+
+/* Statement */
+.statement{padding:130px 0 110px}
+.st-grid{display:grid;grid-template-columns:.32fr 1fr;gap:60px}
+.st-side{font-size:16px;color:var(--soft);padding-top:12px;border-top:2px solid var(--deep)}
+.st-side strong{display:block;color:var(--deep);font-weight:600;font-size:17px;margin-bottom:6px}
+.st-text{font-size:clamp(28px,3.3vw,48px);font-weight:400;line-height:1.18;letter-spacing:-.02em}
+.st-text .dim{color:#8AA0A8}
+.facts{margin-top:80px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--mist)}
+.fact{padding:28px 24px 0 0}
+.fact+.fact{padding-left:24px;border-left:1px solid var(--mist)}
+.fact b{display:block;font-size:clamp(40px,4.4vw,64px);font-weight:600;letter-spacing:-.04em;line-height:1}
+.fact span{display:block;margin-top:10px;color:var(--soft);font-size:16px;max-width:22ch}
+
+/* MAP */
+.mapsec{background:var(--deep);color:#fff;padding:120px 0;position:relative;overflow:hidden}
+.map-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:56px}
+.map-head h2{font-size:clamp(40px,5vw,76px);max-width:12ch;letter-spacing:-.04em}
+.map-head p{max-width:42ch;color:rgba(255,255,255,.72)}
+.map-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.map-box{position:relative}
+#uk{width:100%;max-width:560px;height:auto;display:block;margin:0 auto;overflow:visible}
+#uk circle{transition:fill .35s,opacity .35s,r .35s;cursor:pointer}
+#uk .pin{pointer-events:none}
+.map-hint{text-align:center;font-size:14px;color:rgba(255,255,255,.5);margin-top:10px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.tab{background:transparent;border:1.5px solid rgba(255,255,255,.25);color:#fff;font:400 16px/1 "Outfit",sans-serif;padding:12px 18px;border-radius:999px;cursor:pointer;transition:all .2s}
+.tab:hover{border-color:#fff}
+.tab[aria-selected="true"]{background:#fff;color:var(--deep);border-color:#fff;font-weight:500}
+.panel{background:var(--petrol);border-radius:28px;padding:38px;position:relative;overflow:hidden}
+.panel .fw{display:inline-flex;align-items:center;gap:10px;font-size:15px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1)}
+.panel .fw i{width:10px;height:10px;border-radius:50%;background:var(--cyan)}
+.panel.scot .fw i{background:var(--yellow)}
+.panel h3{font-size:clamp(30px,3vw,44px);margin-top:20px}
+.panel .desc{margin-top:14px;color:rgba(255,255,255,.8);max-width:46ch}
+.panel dl{margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:20px 30px}
+.panel dt{font-size:14px;color:rgba(255,255,255,.6)}
+.panel dd{margin:4px 0 0;font-size:17px;font-weight:500}
+.panel .acts{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+.panel .note{margin-top:18px;font-size:14px;color:rgba(255,255,255,.55)}
+.fade{animation:fadein .4s var(--ease)}
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Featured project */
+.feature{padding:0;background:var(--ice)}
+.feat-grid{display:grid;grid-template-columns:1.15fr 1fr;min-height:720px}
+.feat-img{position:relative;overflow:hidden;background:var(--petrol)}
+.feat-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feat-img .lbl{position:absolute;left:28px;top:28px;background:var(--yellow);color:var(--deep);font-size:15px;font-weight:500;padding:9px 16px;border-radius:999px}
+.feat-body{padding:100px clamp(28px,5vw,80px);display:flex;flex-direction:column;justify-content:center}
+.feat-body .kicker{font-size:16px;color:var(--soft)}
+.feat-body h2{font-size:clamp(34px,3.6vw,54px);margin-top:12px}
+.story{margin-top:38px;display:grid;gap:26px}
+.story div{display:grid;grid-template-columns:120px 1fr;gap:20px;padding-top:20px;border-top:1px solid #cfe0e8}
+.story h4{font-size:17px;font-weight:600;letter-spacing:0;line-height:1.4}
+.story p{color:var(--soft);font-size:17px}
+.more-proj{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.more-proj span{font-size:15px;color:var(--soft);margin-right:6px}
+.more-proj a{font-size:15px;text-decoration:none;padding:9px 15px;border-radius:999px;border:1.5px solid #cfe0e8;background:#fff}
+.more-proj a:hover{border-color:var(--petrol)}
+
+/* Lifecycle services */
+.life{padding:130px 0}
+.life-head{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:end;margin-bottom:60px}
+.life-head h2{font-size:clamp(40px,5vw,76px);letter-spacing:-.04em}
+.search{position:relative}
+.search input{width:100%;font:400 19px "Outfit",sans-serif;padding:22px 24px 22px 62px;border:0;border-bottom:2px solid var(--deep);background:transparent;color:var(--deep);border-radius:0}
+.search input:focus{outline:none;border-color:var(--cyan)}
+.search svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);width:24px;height:24px;stroke:var(--deep)}
+.hits{margin-top:14px;font-size:15px;color:var(--soft);min-height:24px}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--deep)}
+.col{padding:30px 26px 10px 0}
+.col+.col{padding-left:26px;border-left:1px solid var(--mist)}
+.col .num{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--soft)}
+.col .num i{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--cyan);display:grid;place-items:center;font-style:normal;font-weight:600;color:var(--petrol)}
+.col h3{font-size:28px;margin:18px 0 18px}
+.col ul{list-style:none;margin:0;padding:0}
+.col li{padding:9px 0;border-bottom:1px solid var(--mist);font-size:17px;transition:color .2s,opacity .2s}
+.col li.off{opacity:.22}
+.col li.hit{color:var(--petrol);font-weight:500}
+
+/* Network */
+.network{background:var(--petrol);color:#fff;padding:130px 0;position:relative;overflow:hidden}
+.net-arcs{position:absolute;right:-260px;top:50%;transform:translateY(-50%);width:820px;height:820px;opacity:.9;pointer-events:none}
+.network .big{font-size:clamp(80px,14vw,210px);font-weight:700;letter-spacing:-.06em;line-height:.85}
+.network .big-sub{font-size:clamp(22px,2.2vw,32px);font-weight:400;margin-top:16px;max-width:24ch}
+.partners{margin-top:70px;position:relative;z-index:1;max-width:1000px;font-size:clamp(24px,2.6vw,38px);font-weight:500;line-height:1.5;letter-spacing:-.02em}
+.partners span{white-space:nowrap}
+.partners i{display:inline-block;width:12px;height:12px;border-radius:50%;border:2.5px solid var(--yellow);margin:0 18px;vertical-align:middle}
+.partners em{font-style:normal;color:rgba(255,255,255,.55)}
+.network .acts{margin-top:50px;display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+
+/* Sector index */
+.sectors{padding:130px 0}
+.sec-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.sec-top h2{font-size:clamp(40px,5vw,76px);letter-spacing:-.04em}
+.sec-top p{max-width:40ch;color:var(--soft)}
+.index{display:grid;grid-template-columns:repeat(3,1fr);column-gap:40px;border-top:2px solid var(--deep);position:relative}
+.index a{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--mist);text-decoration:none;font-size:clamp(20px,1.8vw,26px);font-weight:500;letter-spacing:-.01em;transition:color .2s,padding .3s var(--ease)}
+.index a svg{width:20px;height:20px;opacity:0;transition:opacity .2s}
+.index a:hover,.index a:focus-visible{color:var(--petrol);padding-left:10px}
+.index a:hover svg{opacity:1}
+.peek{position:fixed;width:260px;aspect-ratio:312/400;border-radius:20px;overflow:hidden;pointer-events:none;opacity:0;transform:scale(.9);transition:opacity .25s,transform .25s;z-index:40;box-shadow:0 30px 60px rgba(0,35,43,.3)}
+.peek.on{opacity:1;transform:scale(1)}
+.peek img{width:100%;height:100%;object-fit:cover}
+
+/* Insights */
+.ins{padding:0 0 130px}
+.ins-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:50px}
+.ins-main{text-decoration:none;display:block}
+.ins-main .im{border-radius:26px;overflow:hidden;aspect-ratio:16/10;background:var(--mist)}
+.ins-main .im img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.ins-main:hover .im img{transform:scale(1.03)}
+.ins-main .m{margin-top:20px;font-size:15px;color:var(--soft)}
+.ins-main h3{margin-top:8px;font-size:clamp(26px,2.4vw,36px);line-height:1.15}
+.ins-list h2{font-size:clamp(34px,3.4vw,50px);margin-bottom:24px}
+.ins-list a{display:block;text-decoration:none;padding:24px 0;border-top:1px solid var(--mist)}
+.ins-list a .m{font-size:15px;color:var(--soft)}
+.ins-list a h3{font-size:22px;font-weight:500;line-height:1.3;margin-top:6px}
+.ins-list a:hover h3{text-decoration:underline;text-decoration-color:var(--yellow);text-underline-offset:5px}
+.ins-list .all{display:inline-block;margin-top:20px;font-weight:500;text-decoration:none;border-bottom:2px solid var(--yellow)}
+
+/* Close */
+.close{padding:0 0 0}
+.close-grid{display:grid;grid-template-columns:1fr 1fr}
+.faq{background:var(--ice);padding:100px clamp(28px,5vw,80px)}
+.faq h2{font-size:clamp(32px,3.2vw,46px);margin-bottom:26px}
+details{border-top:1.5px solid #cfe0e8}
+details:last-child{border-bottom:1.5px solid #cfe0e8}
+summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-size:19px;font-weight:500;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:28px;font-weight:300;color:var(--petrol)}
+details[open] summary::after{content:"−"}
+details p{padding:0 0 22px;color:var(--soft);font-size:17px;max-width:56ch}
+.contact{background:var(--yellow);padding:100px clamp(28px,5vw,80px);display:flex;flex-direction:column;justify-content:space-between;gap:40px;position:relative;overflow:hidden}
+.contact h2{font-size:clamp(40px,4.6vw,72px);letter-spacing:-.04em;max-width:10ch}
+.contact p{margin-top:18px;font-size:19px;max-width:36ch}
+.contact .lines{display:grid;gap:8px;font-size:clamp(22px,2vw,30px);font-weight:500}
+.contact .lines a{text-decoration:none;border-bottom:2px solid var(--deep);justify-self:start}
+.contact .ring{position:absolute;right:-120px;bottom:-120px;width:360px;height:360px;border-radius:50%;border:14px solid rgba(0,35,43,.08);pointer-events:none}
+
+/* Footer */
+footer{background:var(--deep);color:rgba(255,255,255,.78);padding:80px 0 30px;font-size:16px}
+.f-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:40px}
+footer .logo{width:170px;color:#fff}
+footer h4{font-size:17px;font-weight:500;color:#fff;letter-spacing:0;margin-bottom:16px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underline;text-decoration-color:var(--yellow)}
+.f-addr{margin-top:22px;line-height:1.7}
+.f-acc{margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:12px}
+.f-acc span{padding:8px 14px;border:1px solid rgba(255,255,255,.18);border-radius:999px;font-size:15px}
+.f-legal{margin-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:rgba(255,255,255,.5)}
+.concept{margin-top:22px;padding:14px 18px;border-radius:12px;background:rgba(255,203,0,.1);font-size:14px;color:rgba(255,255,255,.72)}
+
+/* Responsive */
+@media (max-width:1080px){
+  .nav{display:none}.menu{display:block}
+  .nav.open{display:flex;position:fixed;inset:88px 0 0;background:#fff;color:var(--deep);flex-direction:column;align-items:stretch;padding:20px var(--pad);overflow:auto}
+  .nav.open a{font-size:21px;padding:16px 8px}
+  .nav.open .cta{margin:14px 0 0;text-align:center}
+  .hero-foot,.st-grid,.map-grid,.feat-grid,.life-head,.ins-grid,.close-grid{grid-template-columns:1fr}
+  .switch-wrap{justify-self:start}
+  .feat-img{min-height:420px}
+  .cols{grid-template-columns:1fr 1fr}
+  .col:nth-child(3){padding-left:0;border-left:0}
+  .facts{grid-template-columns:1fr 1fr}
+  .fact:nth-child(3){padding-left:0;border-left:0}
+  .index{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .peek{display:none}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .hero h1{font-size:52px}
+  .statement,.life,.sectors,.mapsec,.network{padding:84px 0}
+  .cols,.facts,.index,.f-grid{grid-template-columns:1fr}
+  .col,.col+.col,.fact,.fact+.fact{padding-left:0;border-left:0}
+  .panel{padding:26px}.panel dl{grid-template-columns:1fr}
+  .story div{grid-template-columns:1fr;gap:6px}
+  .partners i{margin:0 10px}
+  .net-arcs{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Tablet + mobile refinements */
+@media (max-width:1080px){
+  .map-grid{grid-template-columns:.85fr 1.15fr;gap:28px}
+  .panel{padding:28px}.panel dl{grid-template-columns:1fr;gap:14px}
+  .cols{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(280px,46%);overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:12px}
+  .col,.col+.col,.col:nth-child(3){scroll-snap-align:start;padding:30px 22px 10px 0;border-left:0}
+  .col+.col{padding-left:22px;border-left:1px solid var(--mist)}
+  .swipe{display:block !important}
+  .hero{min-height:760px}
+}
+@media (max-width:760px){
+  .map-grid{grid-template-columns:1fr}
+  #uk{max-width:340px}
+  .panel dl{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .hero{min-height:100svh}
+  .hero-go .btn{flex:1 1 100%}
+  .switch button{font-size:14px;padding:13px 8px}
+  .facts{grid-template-columns:1fr 1fr}
+  .fact,.fact+.fact{padding:22px 0 0;border-left:0}
+  .fact:nth-child(even){padding-left:16px;border-left:1px solid var(--mist)}
+  .fact b{font-size:40px}
+  .cols{grid-auto-columns:86%}
+  .partners{display:flex;flex-wrap:wrap;gap:8px;font-size:17px;line-height:1.3}
+  .partners i{display:none}
+  .partners span,.partners em{padding:9px 14px;border:1px solid rgba(255,255,255,.25);border-radius:999px}
+  .index{grid-template-columns:1fr 1fr;column-gap:16px}
+  .index a{font-size:17px;padding:14px 0;line-height:1.25}
+  .index a svg{display:none}
+  .panel dl{grid-template-columns:1fr}
+  .feat-img{min-height:300px}
+  .feat-body{padding:56px 20px}
+  .faq,.contact{padding:72px 20px}
+}
+.swipe{display:none;font-size:15px;color:var(--soft);margin:-8px 0 18px}
+.pulse{animation:pulse .5s var(--ease)}@keyframes pulse{0%{transform:scale(1)}40%{transform:scale(1.05);box-shadow:0 0 0 8px rgba(255,203,0,.25)}100%{transform:scale(1)}}
+#heroText{transition:opacity .25s}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Perfect Circle home">
+      <svg viewBox="0 0 298 111" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path class="lt" d="M117.8 35.9V47.9H111.6V16.1H123.5C129.8 16.1 134 20.3 134 26C134 31.8 129.8 35.9 123.5 35.9H117.8ZM122.7 30.6C125.8 30.6 127.7 28.8 127.7 26.1C127.7 23.3 125.8 21.5 122.7 21.5H117.8V30.6H122.7ZM137.9 47.9V16.1H157.8V21.9H144.1V29.2H156.5V34.7H144.1V42.1H157.8V47.9H137.9ZM172.4 35.7H169.2V48H163V16.1H175.4C181.6 16.1 185.5 20.4 185.5 25.9C185.5 30.3 182.9 33.7 178.7 34.9L185.5 47.9H178.6L172.4 35.7ZM174.2 30.3C177.3 30.3 179.2 28.5 179.2 25.9C179.2 23.2 177.4 21.5 174.2 21.5H169.2V30.3H174.2ZM190.7 47.9V16.1H210.8V22H196.9V29.9H209.3V35.6H197V48H190.7V47.9ZM214.8 47.9V16.1H234.7V21.9H221V29.2H233.4V34.7H221V42.1H234.7V47.9H214.8ZM238.2 32C238.2 21.8 245.9 15.4 254.4 15.4C263.2 15.4 267.7 20.8 269 26L263.2 27.8C262.4 24.7 260 21.4 254.4 21.4C249.6 21.4 244.6 24.8 244.6 32C244.6 38.8 249.4 42.5 254.5 42.5C259.9 42.5 262.6 39 263.4 36L269.2 37.7C268 42.6 263.4 48.5 254.5 48.5C245.6 48.6 238.2 42.2 238.2 32ZM287.4 22V48H281.2V22H271.1V16.1H297.5V22H287.4ZM110 69.6C110 59 117.9 53 125.8 53C133.1 53 138.2 57 139.8 63.1L135.7 64.5C134.5 59.7 131 57 125.8 57C120 57 114.5 61.2 114.5 69.5C114.5 77.8 120 82.1 125.8 82.1C131.2 82.1 134.6 78.8 136 74.5L139.9 75.9C138.2 81.9 133.2 86.1 125.8 86.1C117.6 86.2 110 80.3 110 69.6ZM144.4 53.7H148.9V85.5H144.4V53.7ZM163.7 72.5H159V85.5H154.5V53.7H166.5C172.5 53.7 176.2 57.9 176.2 63.2C176.2 67.8 173.3 71.3 168.5 72.2L176.1 85.5H171L163.7 72.5ZM165.7 68.6C169.3 68.6 171.7 66.5 171.7 63.2C171.7 59.8 169.3 57.7 165.7 57.7H159V68.6H165.7ZM179.2 69.6C179.2 59 187.1 53 195 53C202.3 53 207.4 57 209 63.1L204.9 64.5C203.7 59.7 200.2 57 195 57C189.2 57 183.7 61.2 183.7 69.5C183.7 77.8 189.2 82.1 195 82.1C200.4 82.1 203.8 78.8 205.2 74.5L209 76C207.3 82 202.3 86.2 194.9 86.2C186.8 86.2 179.2 80.3 179.2 69.6ZM213.6 85.6V53.7H218V81.4H233V85.5H213.6V85.6ZM237 85.6V53.7H256.4V57.8H241.4V67.6H255V71.7H241.4V81.4H256.4V85.5H237V85.6Z"/>
+        <path class="lt" d="M54.8 80.8C40.7 80.8 29.2 69.3 29.2 55.2C29.2 41.1 40.7 29.6 54.8 29.6C58.3 29.6 61.6 30.3 64.8 31.6C67 32.5 68 35 67.1 37.2C66.2 39.4 63.7 40.4 61.5 39.5C59.4 38.6 57.2 38.2 54.9 38.2C45.5 38.2 37.8 45.9 37.8 55.3C37.8 64.7 45.5 72.4 54.9 72.4C60 72.4 64.8 70.2 68 66.3C69.5 64.5 72.2 64.3 74 65.8C75.8 67.3 76 70 74.5 71.8C69.5 77.4 62.3 80.8 54.8 80.8Z"/>
+        <path d="M55.2 110.4C24.8 110.4 0 85.6 0 55.2C0 24.8 24.8 0 55.2 0C67.7 0 79.5 4.1 89.3 11.8C91.1 13.3 91.5 15.9 90 17.8C88.5 19.6 85.9 20 84 18.5C75.7 12 65.7 8.5 55.2 8.5C29.5 8.5 8.5 29.5 8.5 55.2C8.5 80.9 29.4 101.9 55.2 101.9C62.4 101.9 69.2 100.3 75.6 97.2C77.7 96.2 80.3 97 81.3 99.2C82.3 101.3 81.5 103.9 79.3 104.9C71.8 108.5 63.7 110.4 55.2 110.4Z" fill="#00B4E5"/>
+        <path d="M56.3 94.5C50.5 94.5 45 93.3 39.8 90.9C37.7 89.9 36.7 87.4 37.7 85.3C38.7 83.2 41.2 82.2 43.3 83.2C47.4 85.1 51.7 86.1 56.3 86.1C73.2 86 87 72.2 87 55.2C87 38.2 73.2 24.4 56.2 24.4C52.8 24.4 49.4 25 46.2 26.1C44 26.9 41.6 25.7 40.8 23.5C40 21.3 41.2 18.9 43.4 18.1C47.5 16.7 51.8 16 56.2 16C77.9 16 95.5 33.6 95.5 55.3C95.5 76.9 77.9 94.5 56.3 94.5Z" fill="#FFCB00"/>
+      </svg>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#sectors">Sectors</a>
+      <a href="#insights">Insights</a>
+      <a href="#projects">Case studies</a>
+      <a href="#about">About us</a>
+      <a href="#map">Procure through us</a>
+      <a class="cta" href="#contact">Contact us</a>
+    </nav>
+    <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h20M4 14h20M4 20h20"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-img"><img src="https://www.perfectcircle.co.uk/uploads/generic/thumbnail/Abberton-Reservoir-Aerial_APPROVED-FOR-USE-HR.jpg" alt="Aerial view of Abberton Reservoir, Essex"></div>
+  <div class="wrap">
+    <h1 id="h1">The experts behind UK infrastructure. One appointment.</h1>
+    <div class="hero-foot">
+      <p id="heroText" aria-live="polite">Public bodies and utilities use Perfect Circle to reach 500+ specialist consultancies through SCAPE's compliant frameworks, with no tender to run.</p>
+      <div class="switch-wrap">
+        <span class="switch-label" id="swl">Where is your project?</span>
+        <div class="switch" id="switch" role="group" aria-labelledby="swl" data-region="ewni">
+          <span class="pill" aria-hidden="true"></span>
+          <button type="button" aria-pressed="true" data-r="ewni">England, Wales &amp; NI</button>
+          <button type="button" aria-pressed="false" data-r="scotland">Scotland</button>
+        </div>
+        <div class="hero-go">
+          <a class="btn btn-yellow" id="heroGo" href="#map">Procure in England, Wales &amp; NI</a>
+          <a class="btn btn-ghost" href="#map">Compare frameworks</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATEMENT -->
+<section class="statement" id="about" aria-label="About Perfect Circle">
+  <div class="wrap">
+    <div class="st-grid">
+      <p class="st-side"><strong>About Perfect Circle</strong>A collective enterprise working across the infrastructure, built and natural environment.</p>
+      <p class="st-text">We bring the UK's leading consultancies together as one team. <span class="dim">You appoint us once, and get the right experts for every stage of your project, from feasibility to handover, with one contract and one point of accountability.</span></p>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>3,000+</b><span>commissions for UK public bodies</span></div>
+      <div class="fact"><b>440+</b><span>public sector and utilities clients</span></div>
+      <div class="fact"><b>92%</b><span>of work from repeat clients</span></div>
+      <div class="fact"><b>£135m</b><span>social value delivered</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP (signature) -->
+<section class="mapsec" id="map" aria-labelledby="map-title">
+  <div class="wrap">
+    <div class="map-head">
+      <h2 id="map-title">Two frameworks. Four nations.</h2>
+      <p>Procurement works differently in Scotland. Select a nation on the map to see the framework, process and contacts that apply to your project.</p>
+    </div>
+    <div class="map-grid">
+      <div class="map-box">
+        <svg id="uk" viewBox="0 0 400 590" role="img" aria-label="Map of the UK. Select a nation."></svg>
+        <p class="map-hint">Tap a nation, or use the buttons</p>
+      </div>
+      <div>
+        <div class="tabs" role="tablist" aria-label="Choose a nation">
+          <button class="tab" role="tab" data-n="england" aria-selected="true">England</button>
+          <button class="tab" role="tab" data-n="wales" aria-selected="false">Wales</button>
+          <button class="tab" role="tab" data-n="ni" aria-selected="false">Northern Ireland</button>
+          <button class="tab" role="tab" data-n="scotland" aria-selected="false">Scotland</button>
+        </div>
+        <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PROJECT -->
+<section class="feature" id="projects" aria-labelledby="feat-title">
+  <div class="feat-grid">
+    <div class="feat-img">
+      <img src="https://www.perfectcircle.co.uk/uploads/generic/hero/_1960xAUTO_fit_center-center_none/79925/nORTHUMBERLAND-RACK3.jpg" alt="New track on the Northumberland Line" loading="lazy">
+      <span class="lbl">Featured case study</span>
+    </div>
+    <div class="feat-body">
+      <p class="kicker">Infrastructure. £160m. Completed. Delivery team: AECOM</p>
+      <h2 id="feat-title">Northumberland Line: a new passenger railway for the North East</h2>
+      <div class="story">
+        <div><h4>Challenge</h4><p>Bring half-hourly passenger trains to the freight-only Blyth &amp; Tyne line between Ashington and Newcastle, through the complex stage gates of the Rail Network Enhancements Pipeline.</p></div>
+        <div><h4>Our role</h4><p>Appointed through SCAPE’s Built Environment Consultancy Services framework, our multidisciplinary team helped Northumberland County Council build the business case and work through rail safety and design rules.</p></div>
+        <div><h4>Outcome</h4><p>Development stage approved in half the usual time. Six new stations, commuting times halved and a £300m boost to the local economy.</p></div>
+      </div>
+      <div class="more-proj">
+        <span>More projects</span>
+        <a href="#projects">Loughborough University Science Park</a>
+        <a href="#projects">Sports Hub, Colchester</a>
+        <a href="#projects">Tower Gardens Pavilion, Skegness</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIFECYCLE SERVICES -->
+<section class="life" id="services" aria-labelledby="life-title">
+  <div class="wrap">
+    <div class="life-head">
+      <h2 id="life-title">Every stage of your project. 200+ services.</h2>
+      <div>
+        <label class="search"><span class="sr">Search services</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l6 6"/></svg>
+          <input id="q" type="search" placeholder="Search services, e.g. ‘BIM’" autocomplete="off">
+        </label>
+        <p class="hits" id="hits" aria-live="polite"></p>
+      </div>
+    </div>
+    <p class="swipe">Swipe to see every stage</p>
+    <div class="cols" id="cols"></div>
+  </div>
+</section>
+
+<!-- NETWORK -->
+<section class="network" aria-labelledby="net-title">
+  <svg class="net-arcs" viewBox="0 0 820 820" aria-hidden="true">
+    <circle cx="410" cy="410" r="390" fill="none" stroke="#00B4E5" stroke-width="16" stroke-linecap="round" pathLength="100" stroke-dasharray="72 100" transform="rotate(110 410 410)"/>
+    <circle cx="410" cy="410" r="340" fill="none" stroke="#FFCB00" stroke-width="16" stroke-linecap="round" pathLength="100" stroke-dasharray="64 100" transform="rotate(200 410 410)"/>
+  </svg>
+  <div class="wrap">
+    <p class="big" id="net-title">35,000</p>
+    <p class="big-sub">professionals across our partners and 500+ pre-qualified suppliers, ready for your project.</p><p style="margin-top:18px;max-width:52ch;color:rgba(255,255,255,.75);position:relative;z-index:1">Perfect Circle is a joint venture owned equally by Pick Everard, Gleeds and AECOM. Tier 1 Preferred Partners can also lead commissions.</p>
+    <p class="partners">
+      <span>Pick Everard</span><i></i><span>Gleeds</span><i></i><span>AECOM</span><i></i><span>Jacobs</span><i></i><span>Rider Levett Bucknall</span><i></i><span>Tetra Tech</span><i></i><span>Tony Gee</span><i></i><span>Stace</span><i></i><span>Gardiner &amp; Theobald</span><i></i><em>and 500+ more</em>
+    </p>
+    <div class="acts">
+      <a class="btn btn-yellow" href="#contact">Join our supply chain</a>
+      <a class="btn btn-ghost" href="#about">Meet the partners</a>
+    </div>
+  </div>
+</section>
+
+<!-- SECTORS -->
+<section class="sectors" id="sectors" aria-labelledby="sec-title">
+  <div class="wrap">
+    <div class="sec-top">
+      <h2 id="sec-title">18 sectors</h2>
+      <p>From rail and water to schools and courts, our partners deliver for every part of the public estate.</p>
+    </div>
+    <nav class="index" id="index" aria-label="Sectors"></nav>
+  </div>
+  <div class="peek" id="peek" aria-hidden="true"><img alt=""></div>
+</section>
+
+<!-- INSIGHTS -->
+<section class="ins" id="insights" aria-label="Insights">
+  <div class="wrap ins-grid">
+    <a class="ins-main" href="#insights">
+      <div class="im"><img src="https://www.perfectcircle.co.uk/uploads/generic/thumbnail/_880xAUTO_crop_center-center_none/Perfect-Circle-Contract-Signing.jpg" alt="Perfect Circle and Tetra Tech contract signing" loading="lazy"></div>
+      <p class="m">Company news, utilities</p>
+      <h3>Tetra Tech joins Perfect Circle to deliver £625m SCAPE Utilities frameworks</h3>
+    </a>
+    <div class="ins-list">
+      <h2>Insights</h2>
+      <a href="#insights"><p class="m">Project news, water</p><h3>Hobhole Pumping Station</h3></a>
+      <a href="#insights"><p class="m">Project news, culture and leisure</p><h3>The Piano Building, Kidderminster</h3></a>
+      <a href="#insights"><p class="m">Project news, regeneration</p><h3>Remediation works completed at the 22-acre Waterfront East Park in Doncaster</h3></a>
+      <a class="all" href="#insights">News, thought leadership and resources</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ + CONTACT -->
+<section class="close" id="contact" aria-label="Questions and contact">
+  <div class="close-grid">
+    <div class="faq" id="faqs">
+      <h2>Common questions</h2>
+      <details open><summary>What is Perfect Circle?</summary><p>An incorporated joint venture owned equally by Pick Everard, Gleeds and AECOM. Public bodies and utilities appoint us through SCAPE frameworks: England, Wales and Northern Ireland share one framework, and Scotland has its own.</p></details>
+      <details><summary>Do we need to run a tender?</summary><p>No. SCAPE frameworks are already fully procurement compliant, so you can appoint directly.</p></details>
+      <details><summary>Is there a cost to access the framework?</summary><p>No. The SCAPE Access Agreement is free, carries no commitment and is signed electronically.</p></details>
+      <details><summary>What social value will my project deliver?</summary><p>On every commission we report local spend within 20 miles, target 45% of supply chain spend with SMEs, and pay suppliers within 30 days. We also agree extra community benefits with each client.</p></details>
+    </div>
+    <div class="contact">
+      <span class="ring" aria-hidden="true"></span>
+      <div>
+        <h2>Start with a conversation</h2>
+        <p>Tell us about your project and we'll put you in touch with the regional lead for your area. For general enquiries, contact Development Director Nigel McCarthy.</p>
+      </div>
+      <div class="lines">
+        <a href="tel:+443450450050">0345 045 0050</a>
+        <a href="mailto:info@perfectcircle.co.uk">info@perfectcircle.co.uk</a>
+      </div>
+      <a class="btn btn-dark" href="#contact" style="align-self:flex-start">Find your regional lead</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div><a class="logo" href="#top" aria-label="Perfect Circle home"></a>
+        <p class="f-addr">Halford House, Charles Street<br>Leicester LE1 1HA<br>0345 045 0050<br>info@perfectcircle.co.uk</p></div>
+      <div><h4>Procure through us</h4><ul><li><a href="#map">England, Wales &amp; NI</a></li><li><a href="#map">Scotland</a></li><li><a href="#map">Compare frameworks</a></li><li><a href="#faqs">FAQs</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#services">Services</a></li><li><a href="#sectors">Sectors</a></li><li><a href="#projects">Case studies</a></li><li><a href="#insights">Insights</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#about">About us</a></li><li><a href="#contact">Join our supply chain</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    </div>
+    <div class="f-acc"><span>Cyber Essentials</span><span>Constructionline</span><span>Acclaim</span><span>Achilles UVDB</span><span>BSI certified</span></div>
+    <div class="f-legal"><p>© 2026 Perfect Circle. Company no. 10219126.</p><p>Privacy &nbsp; Cookies &nbsp; Accessibility</p></div>
+    <p class="concept">Unofficial concept redesign by Rifat, created to accompany a project proposal. Not affiliated with or endorsed by Perfect Circle. Content and images are from perfectcircle.co.uk or are placeholders.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+const hdr=document.querySelector('.hdr');
+const sc=()=>hdr.classList.toggle('solid',window.scrollY>60||document.getElementById('nav').classList.contains('open'));
+sc();addEventListener('scroll',sc,{passive:true});
+document.querySelector('footer .logo').innerHTML=document.querySelector('.hdr .logo').innerHTML;
+const nav=document.getElementById('nav'),mb=document.getElementById('menuBtn');
+mb.onclick=()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);sc()};
+nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded','false');sc()});
+
+const sw=document.getElementById('switch'),go=document.getElementById('heroGo');
+/* Hero region switch */
+const HT={ewni:"Public bodies and utilities in England, Wales and Northern Ireland use Perfect Circle to reach 500+ specialist consultancies through SCAPE's compliant framework, with no tender to run.",
+ scotland:"Public bodies in Scotland reach the same 500+ specialist consultancies through a dedicated Scotland framework, with its own process and a named Scotland contact."};
+const heroText=document.getElementById('heroText');
+function setHero(r){
+  const scot=r==='scotland';
+  go.textContent=scot?'Procure in Scotland':'Procure in England, Wales & NI';
+  go.href=scot?'#map':'#map';
+  heroText.style.opacity=0;setTimeout(()=>{heroText.textContent=HT[r];heroText.style.opacity=1},200);
+  go.classList.remove('pulse');void go.offsetWidth;go.classList.add('pulse');
+}
+
+sw.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+  const r=b.dataset.r;sw.dataset.region=r;
+  sw.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  setHero(r);
+  select(r==='scotland'?'scotland':'england',false);
+});
+
+/* ---------- UK dot map ---------- */
+const P={ // simplified outlines, [lon,lat]
+ scotland:[[-5,58.6],[-3,58.65],[-3.1,58.4],[-4,57.95],[-3.8,57.7],[-1.8,57.6],[-1.8,57.45],[-2.1,57.15],[-2.5,56.7],[-2.8,56.45],[-2.6,56.25],[-3.2,56.05],[-2.5,56],[-2,55.8],[-2.3,55.6],[-2.7,55.3],[-3.05,55.05],[-3.4,54.97],[-3.6,54.9],[-4.4,54.7],[-5,54.65],[-5.1,55],[-4.65,55.45],[-4.9,55.9],[-5.6,55.3],[-5.7,56],[-5.6,56.5],[-6.2,56.7],[-5.7,57.3],[-5.8,57.8],[-5.2,58.3]],
+ hebrides:[[-6.2,58.5],[-6.9,58.25],[-7.5,57.4],[-7.4,56.95],[-7.05,57.6],[-6.3,58.1]],
+ england:[[-2,55.8],[-1.6,55.6],[-1.5,55],[-1.2,54.6],[-0.4,54.45],[-0.1,54.1],[0.1,53.6],[0.3,53.1],[0.6,52.95],[1.7,52.7],[1.75,52.45],[1.6,52.1],[1.3,51.9],[0.9,51.6],[0.5,51.45],[1.4,51.35],[1.4,51.15],[0.9,50.95],[0.25,50.75],[-0.8,50.75],[-1.3,50.8],[-2,50.6],[-2.5,50.6],[-3.4,50.6],[-3.6,50.25],[-4.2,50.35],[-5,50],[-5.7,50.05],[-5,50.55],[-4.5,51],[-3.6,51.2],[-3,51.2],[-2.6,51.5],[-2.65,51.6],[-2.95,51.9],[-3.1,52.4],[-3,52.8],[-3,53.25],[-3,53.45],[-3.05,53.85],[-2.85,54.2],[-3.2,54.2],[-3.6,54.5],[-3.4,54.97],[-3.05,55.05],[-2.7,55.3],[-2.3,55.6]],
+ wales:[[-2.65,51.6],[-3.2,51.45],[-3.8,51.6],[-4.3,51.65],[-5.25,51.75],[-4.7,52.1],[-4.1,52.4],[-4.1,52.75],[-4.75,52.8],[-4.2,53.15],[-4.6,53.35],[-4.1,53.32],[-3.3,53.35],[-3,53.25],[-3,52.8],[-3.1,52.4],[-2.95,51.9]],
+ ni:[[-7.25,55.05],[-6.95,55.2],[-6.2,55.25],[-5.75,54.85],[-5.5,54.55],[-5.7,54.25],[-6.1,54],[-6.6,54.05],[-7,54.35],[-7.6,54.1],[-8.15,54.45],[-7.75,54.6],[-7.55,54.75],[-7.3,55]]
+};
+const K=64,X=l=>(l+8.4)*0.58*K+12,Y=a=>(58.8-a)*K+10;
+const poly={};for(const k in P)poly[k]=P[k].map(([l,a])=>[X(l),Y(a)]);
+const inside=(x,y,pts)=>{let c=false;for(let i=0,j=pts.length-1;i<pts.length;j=i++){const[xi,yi]=pts[i],[xj,yj]=pts[j];if((yi>y)!=(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi)c=!c}return c};
+const svg=document.getElementById('uk'),NS='http://www.w3.org/2000/svg',G=9.5;
+const dots=[];
+for(let y=8;y<585;y+=G){for(let x=4,row=Math.round(y/G);x<398;x+=G){const xx=x+(row%2?G/2:0);
+  let n=null;for(const k in poly)if(inside(xx,y,poly[k])){n=k==='hebrides'?'scotland':k;break}
+  if(!n)continue;const c=document.createElementNS(NS,'circle');c.setAttribute('cx',xx);c.setAttribute('cy',y);c.setAttribute('r',3.3);c.dataset.n=n;svg.appendChild(c);dots.push(c)}}
+// Pins for HQ + framework labels
+const pin=(lon,lat,label)=>{const g=document.createElementNS(NS,'g');g.setAttribute('class','pin');
+  g.innerHTML=`<circle cx="${X(lon)}" cy="${Y(lat)}" r="9" fill="none" stroke="#fff" stroke-width="2"/><circle cx="${X(lon)}" cy="${Y(lat)}" r="3.5" fill="#fff"/><text x="${X(lon)+15}" y="${Y(lat)+5}" fill="#fff" font-size="14" font-family="Outfit" font-weight="500">${label}</text>`;svg.appendChild(g)};
+pin(-1.13,52.63,'Leicester HQ');
+svg.addEventListener('click',e=>{const n=e.target.dataset&&e.target.dataset.n;if(n)select(n,true)});
+
+const D={
+ england:{fw:'SCAPE Consultancy framework',name:'England',desc:'Councils, NHS trusts, schools, police, fire and central government bodies in England appoint us directly through the SCAPE Consultancy framework.',lead:'Regional leads in nine English regions',process:'Four steps, starting with a free Access Agreement',shared:'Shared with Wales and Northern Ireland',projects:'3,000+ commissions UK-wide',href:'#contact',cta:'Procure in England'},
+ wales:{fw:'SCAPE Consultancy framework',name:'Wales',desc:'Welsh public bodies use the same framework as England and Northern Ireland, with our framework brochure available in Welsh (Ein Llyfryn).',lead:'Three regional contacts in Wales',process:'Four steps, starting with a free Access Agreement',shared:'Shared with England and Northern Ireland',projects:'Welsh-language brochure available',href:'#contact',cta:'Procure in Wales'},
+ ni:{fw:'SCAPE Consultancy framework',name:'Northern Ireland',desc:'Public bodies in Northern Ireland access the same compliant framework, with support from a dedicated regional lead.',lead:'Three regional contacts in Northern Ireland',process:'Four steps, starting with a free Access Agreement',shared:'Shared with England and Wales',projects:'Contacts from AECOM, Gleeds and RLB',href:'#contact',cta:'Procure in Northern Ireland'},
+ scotland:{fw:'SCAPE Scotland Consultancy framework',name:'Scotland',desc:'Scotland has its own framework and process, designed for Scottish procurement rules and public bodies.',lead:'Steven Sharoudi, Gleeds',process:'Scotland-specific steps and documents',shared:'Separate framework for Scotland only',projects:'[Confirm Scotland framework name and steps]',href:'#contact',cta:'Procure in Scotland'}
+};
+const panel=document.getElementById('panel');
+function select(n,fromMap){
+  const scot=n==='scotland';
+  dots.forEach(c=>{const d=c.dataset.n,isSel=d===n,sameFw=!scot&&d!=='scotland';
+    c.setAttribute('fill',isSel?(scot?'#FFCB00':'#00B4E5'):sameFw?'#2b7f99':'#ffffff');
+    c.style.opacity=isSel?1:sameFw?.9:.22;c.setAttribute('r',isSel?3.9:3.3)});
+  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.n===n));
+  const d=D[n];
+  panel.className='panel fade'+(scot?' scot':'');void panel.offsetWidth;
+  panel.innerHTML=`<span class="fw"><i></i>${d.fw}</span><h3>${d.name}</h3><p class="desc">${d.desc}</p>
+   <dl><div><dt>Framework</dt><dd>${d.shared}</dd></div><div><dt>Your contact</dt><dd>${d.lead}</dd></div><div><dt>Process</dt><dd>${d.process}</dd></div><div><dt>Good to know</dt><dd>${d.projects}</dd></div></dl>
+   <div class="acts"><a class="btn btn-yellow" href="${d.href}">${d.cta}</a><a class="btn btn-ghost" href="#faqs">Read the FAQs</a></div>`;
+  if(fromMap&&sw.dataset.region!==(scot?'scotland':'ewni')){const r=scot?'scotland':'ewni',b=sw.querySelector(`[data-r="${r}"]`);sw.dataset.region=r;sw.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));setHero(r)}
+}
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>select(t.dataset.n,true));
+select('england',false);
+
+// one orchestrated reveal: dots ripple in from Leicester when the map enters view
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;io.disconnect();
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const ox=X(-1.13),oy=Y(52.63);
+  dots.forEach(c=>{const d=Math.hypot(c.cx.baseVal.value-ox,c.cy.baseVal.value-oy);c.animate([{opacity:0,transform:'scale(.2)'},{opacity:c.style.opacity}],{duration:500,delay:d*2.2,fill:'backwards',easing:'ease-out'})});
+})},{threshold:.3});
+io.observe(svg);
+
+/* ---------- Lifecycle services ---------- */
+const L=[
+ ['Plan','Feasibility and strategy',['Feasibility Studies','Business Case Preparation','Masterplanning','Environmental Impact Assessments','Flood Risk Assessments','Biodiversity Net Gain Strategies','Ground Investigation','Procurement Advice']],
+ ['Design','Design and engineering',['Architecture','Civil Engineering Design','Bridge Engineering','Highways Design','Building Services Design','Fire Engineering & Strategy','BIM','Landscape Architecture']],
+ ['Deliver','Delivery and assurance',['Cost Consultancy','Project & Programme Management','Principal Designer','CDM Services','Employers Agent','Contract Advice & Dispute Resolution','Health & Safety Consultancy','Party Wall Surveying']],
+ ['Operate','Operate and maintain',['Asset Management','Facilities Management','Condition Surveys & Testing','Decarbonisation Advice','Energy Strategies','ESG Audit & Assurance','Infrastructure Asset Maintenance','Cyber Security']]
+];
+const cols=document.getElementById('cols');
+cols.innerHTML=L.map(([s,sub,items],i)=>`<div class="col"><p class="num"><i>${i+1}</i>${sub}</p><h3>${s}</h3><ul>${items.map(x=>`<li>${x.replace(/&/g,'&amp;')}</li>`).join('')}</ul></div>`).join('');
+const q=document.getElementById('q'),hits=document.getElementById('hits'),lis=[...cols.querySelectorAll('li')];
+q.oninput=()=>{const t=q.value.trim().toLowerCase();let n=0;
+  lis.forEach(li=>{const m=t&&li.textContent.toLowerCase().includes(t);li.classList.toggle('hit',!!m);li.classList.toggle('off',!!t&&!m);if(m)n++});
+  const f=cols.querySelector('li.hit');if(f&&cols.scrollWidth>cols.clientWidth)cols.scrollTo({left:f.closest('.col').offsetLeft-cols.offsetLeft});
+  hits.innerHTML=!t?'Showing highlights from 200+ services':n?`${n} match${n>1?'es':''} highlighted below`:`No highlight here. Our full list covers 200+ services, so <a href="#contact">ask our team</a>.`};
+q.oninput();
+
+/* ---------- Sector index with image peek ---------- */
+const SB='https://www.perfectcircle.co.uk/uploads/generic/sector/_312x470_crop_center-center_none/';
+const S=[['Rail','63942/Rail.jpg'],['Highways','Highways.jpg'],['Aviation','Aviation.jpg'],['Marine, Coastal and Water','Marine-Coastal-and-Water.jpg'],['Energy and Utilities','Energy-and-utilities.jpg'],['Nuclear','Nuclear.jpg'],['Environmental','63928/Environmental.jpg'],['Defence','Defence.jpg'],['Blue Light','Blue-Light.jpg'],['Justice','Justice.jpg'],['Healthcare','Healthcare.jpg'],['Education','63924/Education.jpg'],['Housing','Housing.jpg'],['Civic','Civic.jpg'],['Public Realm','Public-Realm.jpg'],['Culture and Leisure','Culture-and-Leisure.jpg'],['Sports','Sports.jpg'],['Workplace','Workplace.jpg']];
+const idx=document.getElementById('index'),peek=document.getElementById('peek'),pimg=peek.querySelector('img');
+idx.innerHTML=S.map(([n,f])=>`<a href="#sectors" data-img="${SB+f}">${n}<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>`).join('');
+S.forEach(([,f])=>{const i=new Image();i.src=SB+f});
+idx.querySelectorAll('a').forEach(a=>{
+  a.onmouseenter=()=>{pimg.src=a.dataset.img;peek.classList.add('on')};
+  a.onmouseleave=()=>peek.classList.remove('on');
+  a.onmousemove=e=>{peek.style.left=(e.clientX+24)+'px';peek.style.top=(e.clientY-160)+'px'};
+});
+})();
+</script>
+</body>
+</html>
